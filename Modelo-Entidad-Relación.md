@@ -1,3 +1,23 @@
+# Relaciones principales
+
+USUARIOS 1 —— N CITAS
+Un usuario (paciente) puede tener muchas citas.
+
+PSICOLOGOS 1 —— N CITAS
+Un psicólogo puede atender muchas citas.
+
+SERVICIOS 1 —— N CITAS
+Cada cita corresponde a un tipo de servicio.
+
+MODALIDADES 1 —— N CITAS
+Cada cita tiene una modalidad (online/presencial).
+
+ESTADOS_CITA 1 —— N CITAS
+Cada cita tiene un estado (pendiente, confirmada, etc.).
+
+
+
+<img width="1137" height="643" alt="image" src="https://github.com/user-attachments/assets/1f8b2d35-05d9-47c5-8a97-2ff206fce8e0" />
 
 # ENTIDADES Y RELACIONES (explicación)
 ## Entidades
@@ -91,23 +111,3 @@ FK: id_modalidad
 
 FK: id_estado
 
-# Relaciones principales
-
-USUARIOS 1 —— N CITAS
-Un usuario (paciente) puede tener muchas citas.
-
-PSICOLOGOS 1 —— N CITAS
-Un psicólogo puede atender muchas citas.
-
-SERVICIOS 1 —— N CITAS
-Cada cita corresponde a un tipo de servicio.
-
-MODALIDADES 1 —— N CITAS
-Cada cita tiene una modalidad (online/presencial).
-
-ESTADOS_CITA 1 —— N CITAS
-Cada cita tiene un estado (pendiente, confirmada, etc.).
-
-
-
-<img width="1137" height="643" alt="image" src="https://github.com/user-attachments/assets/1f8b2d35-05d9-47c5-8a97-2ff206fce8e0" />
