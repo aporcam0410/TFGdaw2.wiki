@@ -17,7 +17,7 @@ Cada cita tiene un estado (pendiente, confirmada, etc.).
 
 
 
-<img width="1205" height="820" alt="image" src="https://github.com/user-attachments/assets/c837aefc-b7ad-419b-acc9-283f3c9e4078" />
+<img width="1170" height="798" alt="image" src="https://github.com/user-attachments/assets/a986040a-8b93-48cd-8ffc-c065511390db" />
 
 # ENTIDADES Y RELACIONES (explicación)
 ## Entidades
