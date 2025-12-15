@@ -1,3 +1,5 @@
+# ENTIDADES Y RELACIONES (explicación)
+
 # Relaciones principales
 
 USUARIOS 1 —— N CITAS
@@ -19,7 +21,7 @@ Cada cita tiene un estado (pendiente, confirmada, etc.).
 
 <img width="1170" height="798" alt="image" src="https://github.com/user-attachments/assets/a986040a-8b93-48cd-8ffc-c065511390db" />
 
-# ENTIDADES Y RELACIONES (explicación)
+
 ## Entidades
 ## USUARIOS
 
