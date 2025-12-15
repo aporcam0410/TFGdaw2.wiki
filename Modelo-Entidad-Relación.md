@@ -1,6 +1,6 @@
 # ENTIDADES Y RELACIONES (explicación)
 
-# Relaciones principales
+## Relaciones principales
 
 USUARIOS 1 —— N CITAS
 Un usuario (paciente) puede tener muchas citas.
