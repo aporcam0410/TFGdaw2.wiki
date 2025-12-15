@@ -27,7 +27,7 @@ PK: id_rol
 
 nombre_rol
 
-## Relación:
+### Relación:
 
 Un rol puede tener muchos usuarios
 
