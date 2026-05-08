@@ -19,11 +19,12 @@ Cada cita tiene un estado (pendiente, confirmada, etc.).
 
 
 
-<img width="1170" height="798" alt="image" src="https://github.com/user-attachments/assets/a986040a-8b93-48cd-8ffc-c065511390db" />
+<img width="1065" height="586" alt="Relacionbasedatos" src="https://github.com/user-attachments/assets/5c781663-401e-4d34-ac64-f2bc252d022a" />
+
 
 
 ## Entidades
-## USUARIOS
+##USUARIOS
 
 PK: id_usuario
 
@@ -43,21 +44,24 @@ fecha_registro
 
 FK: id_rol
 
-## ROLES
+
+##ROLES
 
 PK: id_rol
 
 nombre_rol
 
-### Relación:
 
-Un rol puede tener muchos usuarios
+Relación
 
-Un usuario tiene un solo rol
+Un rol puede tener muchos usuarios.
+
+Un usuario tiene un solo rol.
+
 
 ROLES 1 —— N USUARIOS
 
-## PSICOLOGOS
+##PSICOLOGOS
 
 PK: id_psicologo
 
@@ -69,7 +73,8 @@ email
 
 telefono
 
-## SERVICIOS
+
+##SERVICIOS
 
 PK: id_servicio
 
@@ -79,19 +84,40 @@ descripcion
 
 duracion_min
 
-## MODALIDADES
+precio
+
+
+##PSICOLOGO_SERVICIO
+
+PK: id_psicologo_servicio
+
+FK: id_psicologo
+
+FK: id_servicio
+
+Relación
+
+Un psicólogo puede ofrecer muchos servicios.
+
+Un servicio puede ser ofrecido por muchos psicólogos.
+
+PSICOLOGOS N —— N SERVICIOS
+
+##MODALIDADES
 
 PK: id_modalidad
 
 nombre_modalidad
 
-## ESTADOS_CITA
+
+##ESTADOS_CITA
 
 PK: id_estado
 
 nombre_estado
 
-## CITAS
+
+##CITAS
 
 PK: id_cita
 
@@ -102,6 +128,8 @@ hora
 observaciones
 
 fecha_creacion
+
+precio_final
 
 FK: id_usuario
 
