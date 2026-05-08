@@ -24,7 +24,7 @@ Cada cita tiene un estado (pendiente, confirmada, etc.).
 
 
 ## Entidades
-##USUARIOS
+## USUARIOS
 
 PK: id_usuario
 
@@ -45,7 +45,7 @@ fecha_registro
 FK: id_rol
 
 
-##ROLES
+## ROLES
 
 PK: id_rol
 
@@ -61,7 +61,7 @@ Un usuario tiene un solo rol.
 
 ROLES 1 —— N USUARIOS
 
-##PSICOLOGOS
+## PSICOLOGOS
 
 PK: id_psicologo
 
@@ -74,7 +74,7 @@ email
 telefono
 
 
-##SERVICIOS
+## SERVICIOS
 
 PK: id_servicio
 
@@ -87,7 +87,7 @@ duracion_min
 precio
 
 
-##PSICOLOGO_SERVICIO
+## PSICOLOGO_SERVICIO
 
 PK: id_psicologo_servicio
 
@@ -103,21 +103,21 @@ Un servicio puede ser ofrecido por muchos psicólogos.
 
 PSICOLOGOS N —— N SERVICIOS
 
-##MODALIDADES
+## MODALIDADES
 
 PK: id_modalidad
 
 nombre_modalidad
 
 
-##ESTADOS_CITA
+## ESTADOS_CITA
 
 PK: id_estado
 
 nombre_estado
 
 
-##CITAS
+## CITAS
 
 PK: id_cita
 
