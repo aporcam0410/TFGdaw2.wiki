@@ -57,12 +57,12 @@ El componente `ProtectedRoute` acepta una prop `adminOnly` que permite proteger 
 Cada recurso tiene su propio controlador con los métodos estándar (`index`, `show`, `store`, `update`, `destroy`). Añadir un nuevo recurso a la API implica crear un modelo, una migración y un controlador siguiendo la misma estructura sin modificar el código existente.
 
 
-
+---
 ### 3.3. Arquitectura de ficheros
 
 #### Frontend (`clinica/src/`)
 
-´´´
+```
 src/
 ├── App.jsx                  # Definición de todas las rutas de la aplicación
 ├── main.jsx                 # Punto de entrada, monta el router y el contexto de autenticación
@@ -95,10 +95,10 @@ src/
         ├── CreateCitaModal.jsx
         └── EditCitaModal.jsx
 
-´´´
+```
 #### Backend (`Laravel/`)
 
-´´´
+```
 Laravel/
 ├── routes/
 │   └── api.php              # Todas las rutas de la API REST
@@ -122,8 +122,8 @@ Laravel/
     │   └── Rol.php
     └── Notifications/
         └── ResetPasswordNotification.php  # Notificación de restablecimiento de contraseña en español
-´´´
-
+```
+---
 ### 3.4. Funcionalidades a reseñar
 
 #### Centralización de endpoints (frontend)
