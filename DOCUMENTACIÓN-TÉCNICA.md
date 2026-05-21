@@ -147,9 +147,6 @@ El proxy de Vercel no es compatible con peticiones `multipart/form-data`. Para s
 #### Recuperación de contraseña por email (frontend + backend)
 El flujo completo de recuperación de contraseña funciona de extremo a extremo. El frontend envía el email al endpoint `/api/forgot-password`. Laravel genera un token, lo almacena en `password_reset_tokens` y envía un correo con un enlace que apunta al frontend de Vercel (`/reset-password?token=...&email=...`). El usuario accede a esa URL en React, introduce la nueva contraseña y el frontend llama a `/api/reset-password` para validar el token y actualizar la contraseña.
 
-#### Proxy Vercel para mixed content (despliegue)
-La aplicación frontend se sirve desde Vercel sobre HTTPS, pero el backend Laravel está en EC2 sobre HTTP. Los navegadores bloquean peticiones HTTP desde páginas HTTPS (mixed content). La solución implementada es configurar `vercel.json` con reglas de rewrite que actúan como proxy: `/api/*` y `/fotos/*` se redirigen internamente a EC2, por lo que el navegador solo ve peticiones HTTPS a Vercel.
-
 ---
 
 ## 5. Mejoras y propuestas para versiones futuras
