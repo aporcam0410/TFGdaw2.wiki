@@ -8,7 +8,7 @@
 
 ## 2. Enlaces del proyecto
 
-- [Prototipo en Figma](https://www.figma.com/design/gN0VS56l6lpVcojX3PKtbD/Peluquer%C3%ADa?m=auto&t=yxRlc2NeaNwKi69n-6)
+- [Prototipo en Figma](https://www.figma.com/design/gj30SYNzh5wc5rFCnxZOe6/Proyecto-TFG-Psicologia?m=auto&t=yxRlc2NeaNwKi69n-6)
 - [Aplicación desplegada — psicologiavelez.vercel.app](https://psicologiavelez.vercel.app)
 
 ---
