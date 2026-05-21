@@ -62,7 +62,7 @@ Cada recurso tiene su propio controlador con los métodos estándar (`index`, `s
 
 #### Frontend (`clinica/src/`)
 
-
+´´´
 src/
 ├── App.jsx                  # Definición de todas las rutas de la aplicación
 ├── main.jsx                 # Punto de entrada, monta el router y el contexto de autenticación
@@ -95,10 +95,10 @@ src/
         ├── CreateCitaModal.jsx
         └── EditCitaModal.jsx
 
-
+´´´
 #### Backend (`Laravel/`)
 
-
+´´´
 Laravel/
 ├── routes/
 │   └── api.php              # Todas las rutas de la API REST
@@ -122,7 +122,7 @@ Laravel/
     │   └── Rol.php
     └── Notifications/
         └── ResetPasswordNotification.php  # Notificación de restablecimiento de contraseña en español
-
+´´´
 
 ### 3.4. Funcionalidades a reseñar
 
